@@ -1,0 +1,9 @@
+# Password Security Toolkit - Dependencies
+
+# Required for secure password hashing
+# bcrypt is the recommended algorithm for password storage
+bcrypt>=4.0.0
+
+# Optional: Progress bar for attack simulations
+# Provides visual feedback during brute force and dictionary attacks
+tqdm>=4.65.0
